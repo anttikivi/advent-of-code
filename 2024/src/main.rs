@@ -7,6 +7,7 @@ mod day_04;
 mod day_05;
 mod day_06;
 mod day_07;
+mod day_08;
 
 fn main() {
     let args: Vec<String> = env::args().collect();
@@ -24,6 +25,7 @@ fn main() {
         5 => day_05::run(),
         6 => day_06::run(),
         7 => day_07::run(),
+        8 => day_08::run(),
         _ => println!("No solution for day {day_to_run}"),
     }
 }
