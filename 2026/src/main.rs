@@ -1,5 +1,6 @@
 mod day_01;
 mod day_02;
+mod day_03;
 
 use std::env;
 
@@ -14,6 +15,7 @@ fn main() {
     match day_to_run {
         1 => day_01::run(),
         2 => day_02::run(),
+        3 => day_03::run(),
         _ => println!("No solution for day {day_to_run}"),
     }
 }
