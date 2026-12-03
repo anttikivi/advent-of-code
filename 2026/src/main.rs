@@ -1,4 +1,5 @@
 mod day_01;
+mod day_02;
 
 use std::env;
 
@@ -9,9 +10,10 @@ fn main() {
         2,
         "You must pass only the day number as an argument! Now got the following arguments: {args:#?}"
     );
-    let day_to_run = args[1].parse::<i32>().unwrap();
+    let day_to_run = args[1].parse().unwrap();
     match day_to_run {
         1 => day_01::run(),
+        2 => day_02::run(),
         _ => println!("No solution for day {day_to_run}"),
     }
 }
