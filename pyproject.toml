@@ -1,2 +1,5 @@
-[tool.black]
+[tool.ruff]
 line-length = 79
+
+[dependency-groups]
+dev = ["requests>=2.34.2"]

@@ -39,7 +39,7 @@ def download_input(year: int, day: int, separate: bool, session: str):
         f"https://adventofcode.com/{year}/day/{day}/input",
         headers={"Cookie": f"session={session}"},
     )
-    if not response.status_code == 200:
+    if response.status_code != 200:
         print(f"Error downloading input for day {day}")
         return
     with open(input_file, "w") as f:
@@ -64,7 +64,7 @@ def main():
     args.session = cast(str, args.session)
 
     if not args.day:
-        for day in range(1, 26):
+        for day in range(1, 26 if args.year < 2025 else 13):
             download_input(
                 args.year,
                 day,

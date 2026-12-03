@@ -1,4 +1,5 @@
 .DS_Store
 input/
+target/
 input.txt
 test.txt
